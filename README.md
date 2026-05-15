@@ -124,6 +124,6 @@ pip install flask
 - The project runs locally without errors using:
   ```bash
   python app.py
-
+  ```
 
 # one_hundred_solitude_book
